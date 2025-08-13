@@ -1,0 +1,8 @@
+{
+    "name": "Autodelete Custom Study Session",
+    "version": "0.1",
+    "description": "Allows users to no longer worry about a Custom Study Session deck that has been left empty after all cards have been studied.",
+    "author": "Oussama Moutaoikil",
+    "homepage": "https://github.com/singularhomology/anki-autodelete-custom-study",
+    "min_anki_version": "2.1.41"
+}
